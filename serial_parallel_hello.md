@@ -8,7 +8,8 @@
   - [Run with pdfws cluster](#pdws-serial-c-run-pdwfs-cluster)  
 - [pdwfs with parallel C application](#pdws-parallel-c)  
   - [Compile](#pdws-parallel-c-compile)  
-  - [Run without pdfws](#pdws-parallel-c-run-nopdwfs)  
+  - [Run without pdfws on cluster](#pdws-parallel-c-run-nopdwfs)  
+  - [Run with pdfws on cluster](#pdws-parallel-c-run-pdwfs)  
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
@@ -172,7 +173,7 @@ Very similarly as the local execution, it just happens on a compute node of a cl
 <a name="pdws-parallel-c"/>
 
 ## pdwfs with parallel C application
-The parallel version of the "simulation" follows the same idea. The simulation outputs two files `staged/Cpok_0` and `staged/Cpok_N` written by rank 0 and rank N=nb_rank/2. They contain similar data, only the integer value will be different as the rank number is added and potentially the machine name if rank N runs on another node than rank0. Typically on 48 ranks deployed on nodes that have 24 cores:  
+The parallel version of the "simulation" follows the same idea. The simulation outputs two files `staged/Cpok_0` and `staged/Cpok_N` written by rank 0 and rank N=nb_rank/2. They contain similar data, only the integer value will be different as the rank number is added and potentially the machine name if rank N runs on another node than rank 0. Typically on 48 ranks deployed on nodes that have 24 cores:  
 `staged/Cpok_0` 
 ```
 Hello miriel002.plafrim.cluster 0
