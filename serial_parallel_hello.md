@@ -24,7 +24,7 @@ Hello devel02.plafrim.cluster 3
 Hello devel02.plafrim.cluster 4
 ```
 
-The post-processing reads `staged/Cpok`, extracts the first line and outputs it in file `./resC`. Typically
+The post-processing reads `staged/Cpok_0`, extracts the first line and outputs it in file `./resC`. Typically
 ```
 Hello devel02.plafrim.cluster 0
 ```
@@ -188,6 +188,11 @@ Hello miriel003.plafrim.cluster 25
 Hello miriel003.plafrim.cluster 26
 Hello miriel003.plafrim.cluster 27
 Hello miriel003.plafrim.cluster 28
+```
+The post-processing reads `staged/Cpok_0` and `staged/Cpok_N`, extracts the first line and outputs it in file `./resC`. Typically:
+```
+Hello miriel002.plafrim.cluster 0
+Hello miriel003.plafrim.cluster 24
 ```
 
 <a name="pdws-parallel-c-compile"/>
