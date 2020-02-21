@@ -1,1 +1,1 @@
-# Serial and MPI parallel hello world with time evolution
+# Hello world with time evolution
