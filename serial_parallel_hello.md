@@ -2,6 +2,8 @@
 
 ##### Table of Contents  
 [pdwfs with serial C application](#pdws-serial-c)  
+[Compile](#pdws-serial-c-compile)  
+[Run without pdfws](#pdws-serial-c-run-nopdwfs)  
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
@@ -21,11 +23,13 @@ The post-processing reads `staged/Cpok`, extracts the first line and outputs it 
 ```
 Hello devel02.plafrim.cluster 0
 ```
+<a name="pdws-serial-c-compile"/>
 
 #### Compile
 ```bash
 source compile.sh
 ```
+<a name="pdws-serial-c-run-nopdwfs"/>
 
 #### Run without pdfws
 ```bash
