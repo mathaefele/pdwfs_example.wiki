@@ -1,4 +1,7 @@
-Hello worlds examples for PadawanFS POSIX based in-transit post-processing tool
+Hello worlds examples for PadawanFS POSIX based in-transit post-processing tool.
+
+This repo provides minimal examples in C and Python that make use of pdwfs. They mimic a simple scientific application workflow, i.e. a simulation running and writing data followed by a post-processing that reads the output data, does a small treatment and writes the final result.
+
 
 - [Serial and MPI parallel hello world](serial_parallel_hello)
 - [Serial and MPI parallel hello world with time evolution](serial_parallel_time_hello)
