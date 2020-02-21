@@ -225,5 +225,5 @@ post-process: running on host miriel002.plafrim.cluster
 ```bash
 sbatch job_pdwfs_mpi.sh
 ```
-**TODO**: not working ofr now on the cluster, srun issues
+**TODO**: not working for now on the cluster, srun issues
 
