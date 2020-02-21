@@ -2,7 +2,7 @@
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
-## pdwfs with C application
+## pdwfs with serial C application
 The "simulation" writes the following in file `staged/Cpok_0` 
 ```
 Hello devel02.plafrim.cluster 0
@@ -17,12 +17,12 @@ The post-processing reads `staged/Cpok`, extracts the first line and outputs it 
 Hello devel02.plafrim.cluster 0
 ```
 
-### Compile
+#### Compile
 ```bash
 source compile.sh
 ```
 
-### Run without pdfws
+#### Run without pdfws
 ```bash
 ./launch_without_pdwfs.sh
 ```
@@ -32,11 +32,11 @@ Typical output:
 simu: running on host devel02.plafrim.cluster
 ########### Launching post-process ##############
 post-process: running on host devel02.plafrim.cluster
-post-process: Hello 0
 ########### Done ##############
 ```
+Here the file `staged/Cpok_0` has been written on disk and read back by the post-processing application.
 
-### Run with pdfws locally on a laptop or the frontend node of a cluster
+#### Run with pdfws locally on a laptop or the frontend node of a cluster
 ```bash
 ./launch_local.sh
 ```
@@ -92,7 +92,9 @@ post-process: running on host devel02.plafrim.cluster
 ########### Done ##############
 ```
 
-### Run with pdfws as a SLURM job on the compute nodes of a cluster
+Here the file `staged/Cpok_0` does not exist anymore. All related POSIX calls have been intercepted by pdwfs and the data stored in a single redis server.
+
+#### Run with pdfws as a SLURM job on the compute nodes of a cluster
 ```bash
 sbatch job_pdwfs.sh
 ```
@@ -146,3 +148,7 @@ PONG
 [PDWFS][137847][TRACE][C] calling libc fclose
 post-process: running on host miriel017.plafrim.cluster
 ```
+
+Very similarly as the local execution, it just happens on a compute node of a cluster with SLURM as batch scheduler. 
+
+## pdwfs with serial C application
