@@ -4,8 +4,8 @@
 - [pdwfs with serial C application](#pdws-serial-c)  
   - [Compile](#pdws-serial-c-compile)  
   - [Run without pdfws](#pdws-serial-c-run-nopdwfs)  
-  - [Run with pdfws locally](#pdws-serial-c-run-run-pdwfs-local)  
-  - [Run with pdfws cluster](#pdws-serial-c-run-run-pdwfs-cluster)  
+  - [Run with pdfws locally](#pdws-serial-c-run-pdwfs-local)  
+  - [Run with pdfws cluster](#pdws-serial-c-run-pdwfs-cluster)  
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
