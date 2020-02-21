@@ -6,6 +6,9 @@
   - [Run without pdfws](#pdws-serial-c-run-nopdwfs)  
   - [Run with pdfws locally](#pdws-serial-c-run-pdwfs-local)  
   - [Run with pdfws cluster](#pdws-serial-c-run-pdwfs-cluster)  
+- [pdwfs with parallel C application](#pdws-parallel-c)  
+  - [Compile](#pdws-parallel-c-compile)  
+  - [Run without pdfws](#pdws-parallel-c-run-nopdwfs)  
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
@@ -166,6 +169,8 @@ post-process: running on host miriel017.plafrim.cluster
 
 Very similarly as the local execution, it just happens on a compute node of a cluster with SLURM as batch scheduler. 
 
+<a name="pdws-parallel-c"/>
+
 ## pdwfs with parallel C application
 The parallel version of the "simulation" follows the same idea. The simulation outputs two files `staged/Cpok_0` and `staged/Cpok_N` written by rank 0 and rank N=nb_rank/2. They contain similar data, only the integer value will be different as the rank number is added and potentially the machine name if rank N runs on another node than rank0. Typically on 48 ranks deployed on nodes that have 24 cores:  
 `staged/Cpok_0` 
@@ -185,10 +190,14 @@ Hello miriel003.plafrim.cluster 27
 Hello miriel003.plafrim.cluster 28
 ```
 
+<a name="pdws-parallel-c-compile"/>
+
 #### Compile
 ```bash
 source compile_mpi.sh
 ```
+
+<a name="pdws-parallel-c-run-nopdwfs"/>
 
 #### Run without pdwfs on compute nodes
 ```bash
