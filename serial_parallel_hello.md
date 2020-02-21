@@ -1,6 +1,6 @@
 # Serial and MPI parallel hello world
 
-[__TOC__]
+[[_TOC_]]
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
