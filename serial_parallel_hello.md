@@ -1,11 +1,11 @@
 # Serial and MPI parallel hello world
 
 ##### Table of Contents  
-[Headers](#pdws-serial-c)  
+[pdwfs with serial C application](#pdws-serial-c)  
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
-<a name="pdws-serial-c"/>
+<a name="pdws-serial-c"/>  
 ## pdwfs with serial C application
 The "simulation" writes the following in file `staged/Cpok_0` 
 ```
