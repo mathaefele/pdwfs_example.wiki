@@ -109,7 +109,7 @@ post-process: running on host devel02.plafrim.cluster
 ########### Done ##############
 ```
 
-Here the file `staged/Cpok_0` does not exist anymore. All related POSIX calls have been intercepted by pdwfs and the data stored in a single redis server.
+Here the file `staged/Cpok_0` does not exist anymore. All related POSIX calls have been intercepted by pdwfs and the data stored in and retrieved from a single redis server.
 
 <a name="pdws-serial-c-run-pdwfs-cluster"/>
 
