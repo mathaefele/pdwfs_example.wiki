@@ -1,6 +1,11 @@
+:toc: macro
+:toc-title:
+:toclevels: 99
+
 # Serial and MPI parallel hello world
 
-[[_TOC_]]
+toc::[]
+
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
