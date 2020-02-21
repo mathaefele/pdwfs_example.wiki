@@ -1,5 +1,7 @@
 # Serial and MPI parallel hello world
 
+[__TOC__]
+
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
 ## pdwfs with serial C application
@@ -152,3 +154,39 @@ post-process: running on host miriel017.plafrim.cluster
 Very similarly as the local execution, it just happens on a compute node of a cluster with SLURM as batch scheduler. 
 
 ## pdwfs with parallel C application
+The parallel version of the "simulation" follows the same idea. The simulation outputs two files `staged/Cpok_0` and `staged/Cpok_N` written by rank 0 and rank N=nb_rank/2. They contain similar data, only the integer value will be different as the rank number is added and potentially the machine name if rank N runs on another node than rank0. Typically on 48 ranks deployed on nodes that have 24 cores:  
+`staged/Cpok_0` 
+```
+Hello miriel002.plafrim.cluster 0
+Hello miriel002.plafrim.cluster 1
+Hello miriel002.plafrim.cluster 2
+Hello miriel002.plafrim.cluster 3
+Hello miriel002.plafrim.cluster 4
+```
+`staged/Cpok_24` 
+```
+Hello miriel003.plafrim.cluster 24
+Hello miriel003.plafrim.cluster 25
+Hello miriel003.plafrim.cluster 26
+Hello miriel003.plafrim.cluster 27
+Hello miriel003.plafrim.cluster 28
+```
+
+#### Compile
+```bash
+source compile_mpi.sh
+```
+
+#### Run without pdwfs on compute nodes
+```bash
+sbatch job_mpi.sh
+```
+Typical output:
+```
+########### Launching simu ##############
+simu: running on host devel02.plafrim.cluster
+########### Launching post-process ##############
+post-process: running on host devel02.plafrim.cluster
+########### Done ##############
+```
+
