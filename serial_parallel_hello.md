@@ -211,9 +211,18 @@ sbatch job_mpi.sh
 Typical output:
 ```
 ########### Launching simu ##############
-simu: running on host devel02.plafrim.cluster
+simu: running on host miriel002.plafrim.cluster
+simu: running on host miriel003.plafrim.cluster
 ########### Launching post-process ##############
-post-process: running on host devel02.plafrim.cluster
+post-process: running on host miriel002.plafrim.cluster
 ########### Done ##############
 ```
+
+<a name="pdws-parallel-c-run-pdwfs"/>
+
+#### Run with pdwfs on compute nodes
+```bash
+sbatch job_pdwfs_mpi.sh
+```
+**TODO**: not working ofr now on the cluster, srun issues
 
