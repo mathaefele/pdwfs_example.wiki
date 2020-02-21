@@ -1,9 +1,11 @@
 # Serial and MPI parallel hello world
 
 ##### Table of Contents  
-[pdwfs with serial C application](#pdws-serial-c)  
-[Compile](#pdws-serial-c-compile)  
-[Run without pdfws](#pdws-serial-c-run-nopdwfs)  
+- [pdwfs with serial C application](#pdws-serial-c)  
+  - [Compile](#pdws-serial-c-compile)  
+  - [Run without pdfws](#pdws-serial-c-run-nopdwfs)  
+  - [Run with pdfws locally](#pdws-serial-c-run-run-pdwfs-local)  
+  - [Run with pdfws cluster](#pdws-serial-c-run-run-pdwfs-cluster)  
 
 All commands showed on this page have to be executed in directory `C/serial_parallel_hello`.
 
@@ -44,6 +46,8 @@ post-process: running on host devel02.plafrim.cluster
 ########### Done ##############
 ```
 Here the file `staged/Cpok_0` has been written on disk and read back by the post-processing application.
+
+<a name="pdws-serial-c-run-pdwfs-local"/>
 
 #### Run with pdfws locally on a laptop or the frontend node of a cluster
 ```bash
@@ -102,6 +106,8 @@ post-process: running on host devel02.plafrim.cluster
 ```
 
 Here the file `staged/Cpok_0` does not exist anymore. All related POSIX calls have been intercepted by pdwfs and the data stored in a single redis server.
+
+<a name="pdws-serial-c-run-pdwfs-cluster"/>
 
 #### Run with pdfws as a SLURM job on the compute nodes of a cluster
 ```bash
