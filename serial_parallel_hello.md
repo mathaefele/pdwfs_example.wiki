@@ -151,4 +151,4 @@ post-process: running on host miriel017.plafrim.cluster
 
 Very similarly as the local execution, it just happens on a compute node of a cluster with SLURM as batch scheduler. 
 
-## pdwfs with serial C application
+## pdwfs with parallel C application
