@@ -168,7 +168,7 @@ PONG
 post-process: running on host miriel017.plafrim.cluster
 ```
 
-Very similarly as the local execution, it just happens on a compute node of a cluster with SLURM as batch scheduler with the redis server and the post-processing running on one node and the simulation on another. 
+Very similarly as the local execution, it just happens on two compute nodes of a cluster with SLURM as batch scheduler with the redis server and the post-processing running on one node and the simulation on another. 
 
 <a name="pdws-parallel-c"/>
 
