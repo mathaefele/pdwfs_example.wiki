@@ -218,6 +218,7 @@ simu: running on host miriel060.plafrim.cluster
 post-process: running on host miriel057.plafrim.cluster
 ########### Done ##############
 ```
+Now the job uses three compute nodes. The redis server and the post-processing running on one node and the simulation on two other nodes with one MPI rank per core.
 
 <a name="pdws-parallel-c-run-pdwfs"/>
 
