@@ -212,10 +212,10 @@ sbatch job_mpi.sh
 Typical output:
 ```
 ########### Launching simu ##############
-simu: running on host miriel002.plafrim.cluster
-simu: running on host miriel003.plafrim.cluster
+simu: running on host miriel058.plafrim.cluster
+simu: running on host miriel060.plafrim.cluster
 ########### Launching post-process ##############
-post-process: running on host miriel002.plafrim.cluster
+post-process: running on host miriel057.plafrim.cluster
 ########### Done ##############
 ```
 
